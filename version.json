@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.30.7",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612307.zip",
-  "notes": "2026.12.30.7 龙门飞剑QTE窗口刷新：游戏重启/多开后自动校验并刷新游戏窗口句柄（失效重找、前台匹配游戏窗口优先跟随），无需重启脚本",
-  "size": 3165773,
-  "sha256": "c4b40787b9058745618f518b31b25094a07050e281fc0c298b4a9624398c17e8",
+  "version": "2026.12.31.1",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612311.zip",
+  "notes": "2026.12.31.1 修复修饰键自动暂停恢复后，下一轮提前选人并按旧血量和 Buff 决策的问题。保留手动热键响应和原有治疗优先级。",
+  "size": 3165902,
+  "sha256": "2f95b8aa57230e7f85764a7da304be3df891f257c0557dcb57e4afb136804eb6",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612307.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612311.zip",
     "size": 1730,
-    "sha256": "0f70d6a9fd3752a13ef826e464df0fe0a29aa2776c84ec4e99afa7b63be18b6b"
+    "sha256": "81bf1d9421e03c33488b3f194a64ee52b86aea2bf358872103d761c07e54ebcd"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612307.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612311.zip",
     "size": 12753,
-    "sha256": "80918c231ffc23d7cc242fe62b9484e20365dc7b5ebcafe73831b601128c380b"
+    "sha256": "197b7b4dcc158fd239ff522007f36f0171ac5555478dd8bd815dfdf9b40bbeca"
   }
 }
