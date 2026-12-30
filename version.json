@@ -1,11 +1,34 @@
-﻿{
-    "version":  "2026.03.22.4",
-    "url":  "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/release/hot_update_20260322_4.zip",
-    "full_urls":  [
-                      "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/release/patch_20260322_3.part01",
-                      "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/release/patch_20260322_3.part02",
-                      "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/release/patch_20260322_3.part03",
-                      "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/release/patch_20260322_3.part04"
-                  ],
-    "notes":  "build: hot update now ships pyc only; full package unchanged"
+{
+  "version": "2026.12.30.4",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612304.zip",
+  "notes": "2026.12.30.4 更新检查修复：放行 Gitee 安全签名重定向、GitHub/Gitee 备用清单同步最新、检查失败按主源优先显示各源脱敏原因、更新源文案改为三源",
+  "size": 3163568,
+  "sha256": "1720ca6fbd58de081a1e65b89f54c1f2f30e5aeba54f0d03ded483d1cf184168",
+  "runtime_repair": {
+    "schema": 1,
+    "component": "jaraco-text",
+    "version": 1,
+    "python": "cp313",
+    "platform": "windows-x64",
+    "files": [
+      {
+        "path": "_internal/setuptools/_vendor/jaraco/text/Lorem ipsum.txt",
+        "size": 1335,
+        "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
+      },
+      {
+        "path": "_internal/setuptools/_vendor/jaraco/text/Lorem_ipsum.txt",
+        "size": 1335,
+        "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
+      }
+    ],
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612304.zip",
+    "size": 1730,
+    "sha256": "99ef6ce85c3b736603e114ca045161c0d3d29180302369959999d7349b069405"
+  },
+  "bootstrap": {
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612304.zip",
+    "size": 12753,
+    "sha256": "7a20202655044bf81d6e0e446259ec26aa7e5a33d2c66fb070336374cce79df6"
+  }
 }
