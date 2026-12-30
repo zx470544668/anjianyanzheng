@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.30.6",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612306.zip",
-  "notes": "2026.12.30.6 输入驱动只保留UU虚拟键盘：隐藏原驱动选项，旧配置/旧机器偏好启动后自动使用UU驱动包；原驱动类仅底层兼容不暴露",
-  "size": 3163156,
-  "sha256": "1841611f135c30bf9ff8644e13a10610d3f6558abe00c03f49233404195c8645",
+  "version": "2026.12.30.7",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612307.zip",
+  "notes": "2026.12.30.7 龙门飞剑QTE窗口刷新：游戏重启/多开后自动校验并刷新游戏窗口句柄（失效重找、前台匹配游戏窗口优先跟随），无需重启脚本",
+  "size": 3165773,
+  "sha256": "c4b40787b9058745618f518b31b25094a07050e281fc0c298b4a9624398c17e8",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612306.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612307.zip",
     "size": 1730,
-    "sha256": "4c827c53b08d28b4bfd101d15043ab27eaf9856a9cdfe4269288714e735fb7d5"
+    "sha256": "0f70d6a9fd3752a13ef826e464df0fe0a29aa2776c84ec4e99afa7b63be18b6b"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612306.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612307.zip",
     "size": 12753,
-    "sha256": "e8328e6eebe6c579c7f121c5e65d2c13cd70f258e8a0913e83dce6daf0337738"
+    "sha256": "80918c231ffc23d7cc242fe62b9484e20365dc7b5ebcafe73831b601128c380b"
   }
 }
