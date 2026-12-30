@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.30.5",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612305.zip",
-  "notes": "2026.12.30.5 龙门飞剑QTE：空闲广域复核不再误重置标定，先查紧致ROI；复核提示与标定几何一致时保持布局并当轮按键，仅字高/行位/槽位真变化才重标定",
-  "size": 3164237,
-  "sha256": "5e05dcb05ee604a0d41d470cc5928dc204e4afcb7e2ee8b8a670b10935d7dd51",
+  "version": "2026.12.30.6",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612306.zip",
+  "notes": "2026.12.30.6 输入驱动只保留UU虚拟键盘：隐藏原驱动选项，旧配置/旧机器偏好启动后自动使用UU驱动包；原驱动类仅底层兼容不暴露",
+  "size": 3163156,
+  "sha256": "1841611f135c30bf9ff8644e13a10610d3f6558abe00c03f49233404195c8645",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612305.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612306.zip",
     "size": 1730,
-    "sha256": "1fa45dd25b8b89cd5175fa68141610d13ec6b4f22956c05050d506235790a697"
+    "sha256": "4c827c53b08d28b4bfd101d15043ab27eaf9856a9cdfe4269288714e735fb7d5"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612305.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612306.zip",
     "size": 12753,
-    "sha256": "6e04da4f2e044de18ad0b9987e8c7c2a64e5bb9e623404f2de7fdd907e4698a1"
+    "sha256": "e8328e6eebe6c579c7f121c5e65d2c13cd70f258e8a0913e83dce6daf0337738"
   }
 }
