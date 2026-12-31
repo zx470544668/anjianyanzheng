@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.31.5",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612315.zip",
-  "notes": "2026.12.31.5 QTE 前台判定支持同进程子窗口（输入法候选框/内嵌网页抢焦点不再误判游戏不在前台），句柄切换和不在前台日志附带窗口标题/类名/exe/PID 诊断信息。",
-  "size": 3172168,
-  "sha256": "8605a4a20cf1ed7a2936aaa5b20dedecc6fe41a908fc5ef40b546400f69d77ba",
+  "version": "2027.1.1.1",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027111.zip",
+  "notes": "2027.1.1.1 修复奶毒蕨菜（迷仙引梦）读条被打断未进CD后不再自动释放的问题：保护窗过后按图标亮暗直接重试，不再死等暗图；移除无用的读条时间窗兜底参数，统一跟随用户公CD+补偿。",
+  "size": 3171558,
+  "sha256": "5e76b0ac9deb05dcce768ff42b0b8f8f1dcb691fd7f9bfb4d71437a500812f1a",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612315.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027111.zip",
     "size": 1730,
-    "sha256": "b69525ae917e598d94cb1a496da2bfcd73df4a9b7127ab4f5e8cb72aa0032124"
+    "sha256": "7caae3c02a28b4d038b3e3ad6cb32b39ad8c86c85e601dde5ede41ec42c00cf3"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612315.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027111.zip",
     "size": 12753,
-    "sha256": "1b7ced110439cebcbfa024a7d9d4f1dfc4c1cf23f4d75662690b76673d67ca6d"
+    "sha256": "0783a3b1999573f9b637c7622635afb36c5f3204dc4ef990d80c2ccc689ed1c7"
   }
 }
