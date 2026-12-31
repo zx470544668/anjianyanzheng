@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.2",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027112.zip",
-  "notes": "2027.1.1.2 修复奶毒一键爆发千蝶漏追击醉舞：蝴蝶快检移至公CD与链尾醉舞内置CD等待后（避免碧蝶引刚召出误判无蝴蝶丢待补）；补放/HP千蝶同样追加醉舞；链尾醉舞现读真实献祭反槽按真加速/普通ICD计时，避免无加速时追击醉舞被游戏内置CD吞掉。",
-  "size": 3171843,
-  "sha256": "955def1d1ff5001de1170510d7fe235bf97690ccba11934dccb84a731bd72009",
+  "version": "2027.1.1.3",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027113.zip",
+  "notes": "2027.1.1.3 奶毒醉舞节奏对齐修复：新增独立醉舞到期钟与非阻塞对齐门，准备窗口按实测醒来开销自适应（解决慢采样下醉舞间隔漂到2.4~2.7秒、圣蝎加速吃不满的问题）；并入经本地复核的A+B防御修复（UU组合键修饰键别名与非法键前置拦截、图外槽位误匹配、WGC帧瓦片拷贝隔离与清帧代次、快照关闭等待、银光回执防倒退）。",
+  "size": 3173529,
+  "sha256": "e4489eab055db498819986f22ec22ac01bd5c7aa5920b53a0d118e3e57232df7",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027112.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027113.zip",
     "size": 1730,
-    "sha256": "72b9766cdf4a40f2ae8d0acf4be8a341fceabbfec72ebe63b5d901c2a4c85b7b"
+    "sha256": "bcdf961b599f3c3107c4cd22393504b1766ce768eb79c73264b0c61ee99d0e3d"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027112.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027113.zip",
     "size": 12753,
-    "sha256": "6bfa4260f2e528bad57ba6c81322971f12aca7b8211a485f1647cc54927abf45"
+    "sha256": "22c33e4e4e7691a2d32a4f7e28f0dcf121891ecfd6fdfd133a9c5e4ec7462745"
   }
 }
