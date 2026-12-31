@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.1",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027111.zip",
-  "notes": "2027.1.1.1 修复奶毒蕨菜（迷仙引梦）读条被打断未进CD后不再自动释放的问题：保护窗过后按图标亮暗直接重试，不再死等暗图；移除无用的读条时间窗兜底参数，统一跟随用户公CD+补偿。",
-  "size": 3171558,
-  "sha256": "5e76b0ac9deb05dcce768ff42b0b8f8f1dcb691fd7f9bfb4d71437a500812f1a",
+  "version": "2027.1.1.2",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027112.zip",
+  "notes": "2027.1.1.2 修复奶毒一键爆发千蝶漏追击醉舞：蝴蝶快检移至公CD与链尾醉舞内置CD等待后（避免碧蝶引刚召出误判无蝴蝶丢待补）；补放/HP千蝶同样追加醉舞；链尾醉舞现读真实献祭反槽按真加速/普通ICD计时，避免无加速时追击醉舞被游戏内置CD吞掉。",
+  "size": 3171843,
+  "sha256": "955def1d1ff5001de1170510d7fe235bf97690ccba11934dccb84a731bd72009",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027111.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027112.zip",
     "size": 1730,
-    "sha256": "7caae3c02a28b4d038b3e3ad6cb32b39ad8c86c85e601dde5ede41ec42c00cf3"
+    "sha256": "72b9766cdf4a40f2ae8d0acf4be8a341fceabbfec72ebe63b5d901c2a4c85b7b"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027111.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027112.zip",
     "size": 12753,
-    "sha256": "0783a3b1999573f9b637c7622635afb36c5f3204dc4ef990d80c2ccc689ed1c7"
+    "sha256": "6bfa4260f2e528bad57ba6c81322971f12aca7b8211a485f1647cc54927abf45"
   }
 }
