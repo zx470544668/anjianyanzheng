@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.4",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027114.zip",
-  "notes": "2027.1.1.4 A+B复审修复精选（经完整源码复核与本地回归）：UU/Buke输入后端补齐insert/home/capslock等标准键、字面加号与小键盘加减号、鼠标中键支持；银光键位比较统一别名（修复ctrl+s与Control+S混写时自动前缀重复发送、绕过读条保护或漏记CD）；图色匹配位移搜索代理候选严格限制在原网格内（防贴边槽位移到邻图误判就绪）；血量填充模型特征统一校验维度/复数/非有限值。",
-  "size": 3177496,
-  "sha256": "b21f8a28b0f808f01f613b7fe0b2e8a09f1e25b12271596005688e958965ecf9",
+  "version": "2027.1.1.5",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027115.zip",
+  "notes": "2027.1.1.5 奶毒醉舞间隔严格对齐「名义ICD+用户补偿」：普通醉舞=2000ms+补偿（默认100ms即2100ms）、圣蝎加速=1538ms+补偿，移除写死的45ms容差与30ms固定余量，用户改补偿值即时生效。",
+  "size": 3178157,
+  "sha256": "8f1ebe838b376dad1263f20c9944b460b76cba4a389615bfd67767f5786af4a7",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027114.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027115.zip",
     "size": 1730,
-    "sha256": "e1c83fa28722d300addd1dc0ec078cd881f51b3ee3f0f902ccdd2b2c8697b1cc"
+    "sha256": "51688d9efe4f6dc86f8d664f007434049a900ceb57d6fb6fcdb337276148e911"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027114.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027115.zip",
     "size": 12753,
-    "sha256": "2172d6a354d888f60e569f2494d3727f7e9dd9f7895fca316d296d694ea0b920"
+    "sha256": "750acf98d2be9a623d599740b6747a4a4e6f3d1de69a8d1c3b3e575e46d7e868"
   }
 }
