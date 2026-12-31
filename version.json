@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.31.2",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612312.zip",
-  "notes": "2026.12.31.2 修复龙门飞剑QTE提示短暂漏识别后提前重新武装、在消失动画内重复按键的问题；重新武装等待覆盖约0.33秒动画。",
-  "size": 3165903,
-  "sha256": "b2d1ecfb5e557a007df12b72ab0a5a7363d7ff9095b159ae606165cccf04ec25",
+  "version": "2026.12.31.3",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612313.zip",
+  "notes": "2026.12.31.3 修复游戏窗口句柄被浏览器或脚本自身窗口抢占：按窗口类名/进程名校验剑网3客户端身份，排除浏览器、本进程Qt窗口和最小化窗口，QTE与抓屏只绑定真实游戏窗口。",
+  "size": 3169282,
+  "sha256": "4c0c0a31e7e1d276e4363a93f21cff09e8f4266931e82e4f9d51413388fa4e00",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612312.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612313.zip",
     "size": 1730,
-    "sha256": "652e7708c0996318ab9cb6b098ebd4f5b685c951baeba85255b73912f0ecb8d0"
+    "sha256": "fe76eb2a0abb44423a26fc1e8c5b8d875b532818931f4e040f6ece94a75babf6"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612312.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612313.zip",
     "size": 12753,
-    "sha256": "eb150e6863650a263bcece8adeb945b5337e88bfddf66faed52f71a8fa59aabc"
+    "sha256": "2a4083407d36e663494dc8c140a4e711100d3c0de616db41da0c131470a6e344"
   }
 }
