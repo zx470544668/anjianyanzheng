@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.6",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027116.zip",
-  "notes": "2027.1.1.6 修复奶毒冰蚕/千蝶后追击醉舞偶发被游戏吞键：所有来源追击醉舞统一短补睡对齐上一发真实 keydown+名义ICD+补偿到期钟，取消非填充提前30ms容差，并以驱动主键 keydown 原生回执落钟。",
-  "size": 3179140,
-  "sha256": "3bec286a5a21b3b2f0b4d24b1de75b36fa1949b31ea94a7720fb8d67be5720df",
+  "version": "2027.1.1.7",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027117.zip",
+  "notes": "2027.1.1.7 批量修复审计确认的去重缺陷共 44 项：6 路跨职业新发现 6 项（橙武等待锁内复查、技能自身CD按keydown回执、奶花彼针冷却/HP防重窗、奶药飘黄防重窗与七情收尾）+ 旧审计复核确认缺陷 38 项（奶毒爆发/基础循环、奶花水月窗口与资源账本、奶药犹解/素柯/药性/温寒观测、奶歌绽雪/HOT判档等）；另保留并强化既有回归。",
+  "size": 3183948,
+  "sha256": "ebd37332e1779ac71a58a789f291c6045494bdf20a30c95f20e3adff8b12ae75",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027116.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027117.zip",
     "size": 1730,
-    "sha256": "c1adb0305562215f0d0419a4c7a919249d0c82d910920233fd51106727238f16"
+    "sha256": "27a3119bf11cdaa200611e0ffa73c74b412c5fc334793f449a10c82ed0703364"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027116.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027117.zip",
     "size": 12753,
-    "sha256": "5b55788d71bb542015ab3d6f7ebfd80634083ede5e64bd0db8f45c5a997ae965"
+    "sha256": "d63e8cb58a8a29ae7a64f23af861dd4b6ce2e3a307c23e60e8d3d0d4070da6fb"
   }
 }
