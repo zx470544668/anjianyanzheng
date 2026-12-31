@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.5",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027115.zip",
-  "notes": "2027.1.1.5 奶毒醉舞间隔严格对齐「名义ICD+用户补偿」：普通醉舞=2000ms+补偿（默认100ms即2100ms）、圣蝎加速=1538ms+补偿，移除写死的45ms容差与30ms固定余量，用户改补偿值即时生效。",
-  "size": 3178157,
-  "sha256": "8f1ebe838b376dad1263f20c9944b460b76cba4a389615bfd67767f5786af4a7",
+  "version": "2027.1.1.6",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027116.zip",
+  "notes": "2027.1.1.6 修复奶毒冰蚕/千蝶后追击醉舞偶发被游戏吞键：所有来源追击醉舞统一短补睡对齐上一发真实 keydown+名义ICD+补偿到期钟，取消非填充提前30ms容差，并以驱动主键 keydown 原生回执落钟。",
+  "size": 3179140,
+  "sha256": "3bec286a5a21b3b2f0b4d24b1de75b36fa1949b31ea94a7720fb8d67be5720df",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027115.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027116.zip",
     "size": 1730,
-    "sha256": "51688d9efe4f6dc86f8d664f007434049a900ceb57d6fb6fcdb337276148e911"
+    "sha256": "c1adb0305562215f0d0419a4c7a919249d0c82d910920233fd51106727238f16"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027115.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027116.zip",
     "size": 12753,
-    "sha256": "750acf98d2be9a623d599740b6747a4a4e6f3d1de69a8d1c3b3e575e46d7e868"
+    "sha256": "5b55788d71bb542015ab3d6f7ebfd80634083ede5e64bd0db8f45c5a997ae965"
   }
 }
