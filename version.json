@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.31.1",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612311.zip",
-  "notes": "2026.12.31.1 修复修饰键自动暂停恢复后，下一轮提前选人并按旧血量和 Buff 决策的问题。保留手动热键响应和原有治疗优先级。",
-  "size": 3165902,
-  "sha256": "2f95b8aa57230e7f85764a7da304be3df891f257c0557dcb57e4afb136804eb6",
+  "version": "2026.12.31.2",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612312.zip",
+  "notes": "2026.12.31.2 修复龙门飞剑QTE提示短暂漏识别后提前重新武装、在消失动画内重复按键的问题；重新武装等待覆盖约0.33秒动画。",
+  "size": 3165903,
+  "sha256": "b2d1ecfb5e557a007df12b72ab0a5a7363d7ff9095b159ae606165cccf04ec25",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612311.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612312.zip",
     "size": 1730,
-    "sha256": "81bf1d9421e03c33488b3f194a64ee52b86aea2bf358872103d761c07e54ebcd"
+    "sha256": "652e7708c0996318ab9cb6b098ebd4f5b685c951baeba85255b73912f0ecb8d0"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612311.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612312.zip",
     "size": 12753,
-    "sha256": "197b7b4dcc158fd239ff522007f36f0171ac5555478dd8bd815dfdf9b40bbeca"
+    "sha256": "eb150e6863650a263bcece8adeb945b5337e88bfddf66faed52f71a8fa59aabc"
   }
 }
