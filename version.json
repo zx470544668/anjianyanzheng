@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.31.3",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612313.zip",
-  "notes": "2026.12.31.3 修复游戏窗口句柄被浏览器或脚本自身窗口抢占：按窗口类名/进程名校验剑网3客户端身份，排除浏览器、本进程Qt窗口和最小化窗口，QTE与抓屏只绑定真实游戏窗口。",
-  "size": 3169282,
-  "sha256": "4c0c0a31e7e1d276e4363a93f21cff09e8f4266931e82e4f9d51413388fa4e00",
+  "version": "2026.12.31.4",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612314.zip",
+  "notes": "2026.12.31.4 修复游戏窗口句柄白名单过严导致部分客户端/高权限窗口切到游戏仍提示不在前台：改为黑名单过滤（排除浏览器、剑网3启动器、内嵌浏览器、资源管理器和本进程窗口），前台可见窗口优先换绑，多候选时选客户区最大的主游戏窗口。",
+  "size": 3169796,
+  "sha256": "8c4be3e88dd0f7b737a771fd56a09617f3017e7dba0714666738896cddb46bc7",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612313.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612314.zip",
     "size": 1730,
-    "sha256": "fe76eb2a0abb44423a26fc1e8c5b8d875b532818931f4e040f6ece94a75babf6"
+    "sha256": "796763ccb3d7844d3609a28a0a7a8977c93d919440a5bdca8a29026a0cc7a3f3"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612313.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612314.zip",
     "size": 12753,
-    "sha256": "2a4083407d36e663494dc8c140a4e711100d3c0de616db41da0c131470a6e344"
+    "sha256": "247dcaf2b3a94603712f4b7bec29519090eefbb00c6efd4dc9e7cc3adebcbdd4"
   }
 }
