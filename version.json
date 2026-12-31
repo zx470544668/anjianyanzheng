@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.31.4",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612314.zip",
-  "notes": "2026.12.31.4 修复游戏窗口句柄白名单过严导致部分客户端/高权限窗口切到游戏仍提示不在前台：改为黑名单过滤（排除浏览器、剑网3启动器、内嵌浏览器、资源管理器和本进程窗口），前台可见窗口优先换绑，多候选时选客户区最大的主游戏窗口。",
-  "size": 3169796,
-  "sha256": "8c4be3e88dd0f7b737a771fd56a09617f3017e7dba0714666738896cddb46bc7",
+  "version": "2026.12.31.5",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_202612315.zip",
+  "notes": "2026.12.31.5 QTE 前台判定支持同进程子窗口（输入法候选框/内嵌网页抢焦点不再误判游戏不在前台），句柄切换和不在前台日志附带窗口标题/类名/exe/PID 诊断信息。",
+  "size": 3172168,
+  "sha256": "8605a4a20cf1ed7a2936aaa5b20dedecc6fe41a908fc5ef40b546400f69d77ba",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612314.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_202612315.zip",
     "size": 1730,
-    "sha256": "796763ccb3d7844d3609a28a0a7a8977c93d919440a5bdca8a29026a0cc7a3f3"
+    "sha256": "b69525ae917e598d94cb1a496da2bfcd73df4a9b7127ab4f5e8cb72aa0032124"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612314.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_202612315.zip",
     "size": 12753,
-    "sha256": "247dcaf2b3a94603712f4b7bec29519090eefbb00c6efd4dc9e7cc3adebcbdd4"
+    "sha256": "1b7ced110439cebcbfa024a7d9d4f1dfc4c1cf23f4d75662690b76673d67ca6d"
   }
 }
