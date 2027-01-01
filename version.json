@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.11",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271111.zip",
-  "notes": "2027.1.1.11 奶毒圣蝎醉舞与四梯队盲区修复：①圣蝎醉舞加速严格只信已确认反槽（图标暗=False 才按 1548+补偿，去掉本地8s账本提前截断），链尾与千蝶后第2发醉舞前均实时单抓圣蝎图标，不再用献祭前缓存帧误判 2110；普通醉舞按下满1秒后实时单抓复查，确认圣蝎buff则把本次到期钟提前回加速节奏（含千蝶前等待）；②OCR：9:4%等分隔符误拼、快缓存签名覆盖彩色快路窗、底板投票绑定本帧防串帧、空读退避跨ROI、填充模型热加载竞态与OOD缓存键、采样帧与写盘失败不占指纹；③识别与模板：零方差/灰度极差<8模板拒存拒配、外置目标抓图失败不回退主槽（运行态与测试页同口径）、换框重置校准、ROI负坐标、低分拒读0%不误判阵亡；④配置/热更/QTE/HDR：拒绝空壳职业档案清空现有配置、拒绝把职业导出文件当整配置加载、职业导入类型与未知来源校验、热更快照与旧通知隔离、QTE逐键前台复核、ZIP分片比对修正、HDR拓扑缓存代次与换屏白点恢复。全量离线回归全绿。",
-  "size": 3209859,
-  "sha256": "07c8957a07ee5d0e38af5164bfc5a053ef6208da63ab6ec563ee2d79f4c81a1e",
+  "version": "2027.1.1.12",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271112.zip",
+  "notes": "2027.1.1.12 龙门飞剑QTE启动后自动切回游戏：新增「启动时自动切回游戏」开关（默认勾选），按钮/热键启动 QTE 后最小化脚本窗口并用 AttachThreadInput 置前游戏，配 3s 自身前台宽限与切回提前结束；修复热键启动后焦点停在脚本窗口导致一直报「游戏不在前台，暂不按键」的问题。",
+  "size": 3212821,
+  "sha256": "96cf6385063ca54f313ac9c864235cfc6705b7c42fdae2a574f0fee7919c324f",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271111.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271112.zip",
     "size": 1730,
-    "sha256": "abd120e6538b27f2f297c80a25e2a8b347598dbf322e754c1f6f1cd668365828"
+    "sha256": "0d6f9eeac1536939c3dcd424114a9dc63e5862200c5233dc65e227ab2639fa01"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271111.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271112.zip",
     "size": 12753,
-    "sha256": "7426f66bbc36644022f275350bf0d72e639fcc3c8a8f778957ed52635b875b4a"
+    "sha256": "db4209f1b99cf2fb6e05a641c90df5467b8a7d31ccf827db53a4dde8c99176b4"
   }
 }
