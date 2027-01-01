@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.13",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271113.zip",
-  "notes": "2027.1.1.13 八路线审查盲区修复与交叉补修：①配置健壮性：hotkeys 被写成 null 不再导致启动崩溃，永久快照损坏/为 null 时安全回退主配置且界面可见错误日志（修早期日志被覆盖）；②输入与热键：Raw Input 接收线程异常退出后重新绑定/追加绑定可恢复且不假成功，共享订阅单方重连不再丢其它管理器的释放/滚轮事件；爆发中途暂停取消只登记已发出的键，不污染 450ms 手动抑制名单；驱动在按下前拒发（如橙武繁音跨窗）撤回本次短标记；多实例同时释放同版 UU 驱动撞文件占用时复核匹配后共用，不再误报驱动包不可用；③技能边界：奶药银光选人键排除做物理键别名归一（含 plus/小键盘加减）；奶秀橙武附加繁音严格限制在 6 秒窗口内（窗口外不发不记调息）；④多屏血条重框跨 Y=0 不裁负坐标行；填充模型 NPZ 加载严格校验版本整数/实数权重/非负 MAE 与样本数。",
-  "size": 3217496,
-  "sha256": "6243915f74e323108e9eb7448b093d451a123314a5ce0dc7f3acf8e673b1da18",
+  "version": "2027.1.1.14",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271114.zip",
+  "notes": "2027.1.1.14 16 路交叉审查与修复：①输入/热键/QTE：修复 UU 组合键修饰键抬起失败后同会话直接发无关键（发键前补抬，失败拒发不记成功回执）；QTE 停止后取消旧帧按键、等锁与补抬期间停止也即时取消，停止超时显示停止中并阻止重启，迟到状态信号按会话号过滤，延迟聚焦复核会话/句柄；②奶毒：圣蝎 buff 未覆盖上一发加速醉舞时该发 ICD 回落普通 2 秒+补偿，爆发等待结束前重读实时反槽，避免早按被游戏吞；③配置/启动：暂时不可读的启动快照不再误判损坏隔离，原件受保护先备份再写；新建/导出配置追加 .json 不再覆盖同名别文件；本地版本字段类型错不再误报更新；④UI：取色/两点标定按像素区间取整；日志轮转原子替换、日期切回重计、单调节流；查窗短锁防死锁；训练线程启动失败恢复；蝴蝶纯色模板拒绝；外置 ROI 原子写与损坏区分；常驻 ready 线程固定参数快照；一键重框严格校验；⑤OCR/填充/HDR：验证帧全 OOD 拒读的候选模型不覆盖旧权重；字模写盘失败抛错；采样目录判重与单调节流；换屏自动 HDR 文案跟随当前屏；模型元数据 NaN/零方差校验与 HDR/EXE 缓存按目标进程隔离；中文截图名与目录过滤；⑥引擎：手动过期阈值/死亡重选/启动宽限期配置热更新，ready 新鲜度改单调时钟；hp_range 录制切职/建段失败/跨会话保护；自动 HDR 诊断缓存修正。",
+  "size": 3237940,
+  "sha256": "4c647182750a7a0059d0759f927d1448ecaaba8de9e6da6a099046520ebdf039",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271113.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271114.zip",
     "size": 1730,
-    "sha256": "085957eb8cfdbd341a5f60ef2697ffa35b8db0927878080a40439ea207c1805c"
+    "sha256": "f38a968525b998a9ec48c86d0a7e5bbc270b90e17dce1825b2020705fdd4b615"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271113.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271114.zip",
     "size": 12753,
-    "sha256": "087adae1cdc6617496b4950be72470b69e8efce40df098ccd23b25d6b71d350f"
+    "sha256": "e37abe73ab4dbee79c8e57b065a9d582fc97d7a6761e888e58747791973f14c8"
   }
 }
