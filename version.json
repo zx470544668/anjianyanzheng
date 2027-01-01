@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.12",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271112.zip",
-  "notes": "2027.1.1.12 龙门飞剑QTE启动后自动切回游戏：新增「启动时自动切回游戏」开关（默认勾选），按钮/热键启动 QTE 后最小化脚本窗口并用 AttachThreadInput 置前游戏，配 3s 自身前台宽限与切回提前结束；修复热键启动后焦点停在脚本窗口导致一直报「游戏不在前台，暂不按键」的问题。",
-  "size": 3212821,
-  "sha256": "96cf6385063ca54f313ac9c864235cfc6705b7c42fdae2a574f0fee7919c324f",
+  "version": "2027.1.1.13",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271113.zip",
+  "notes": "2027.1.1.13 八路线审查盲区修复与交叉补修：①配置健壮性：hotkeys 被写成 null 不再导致启动崩溃，永久快照损坏/为 null 时安全回退主配置且界面可见错误日志（修早期日志被覆盖）；②输入与热键：Raw Input 接收线程异常退出后重新绑定/追加绑定可恢复且不假成功，共享订阅单方重连不再丢其它管理器的释放/滚轮事件；爆发中途暂停取消只登记已发出的键，不污染 450ms 手动抑制名单；驱动在按下前拒发（如橙武繁音跨窗）撤回本次短标记；多实例同时释放同版 UU 驱动撞文件占用时复核匹配后共用，不再误报驱动包不可用；③技能边界：奶药银光选人键排除做物理键别名归一（含 plus/小键盘加减）；奶秀橙武附加繁音严格限制在 6 秒窗口内（窗口外不发不记调息）；④多屏血条重框跨 Y=0 不裁负坐标行；填充模型 NPZ 加载严格校验版本整数/实数权重/非负 MAE 与样本数。",
+  "size": 3217496,
+  "sha256": "6243915f74e323108e9eb7448b093d451a123314a5ce0dc7f3acf8e673b1da18",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271112.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271113.zip",
     "size": 1730,
-    "sha256": "0d6f9eeac1536939c3dcd424114a9dc63e5862200c5233dc65e227ab2639fa01"
+    "sha256": "085957eb8cfdbd341a5f60ef2697ffa35b8db0927878080a40439ea207c1805c"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271112.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271113.zip",
     "size": 12753,
-    "sha256": "db4209f1b99cf2fb6e05a641c90df5467b8a7d31ccf827db53a4dde8c99176b4"
+    "sha256": "087adae1cdc6617496b4950be72470b69e8efce40df098ccd23b25d6b71d350f"
   }
 }
