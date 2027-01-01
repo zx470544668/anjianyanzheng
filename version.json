@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.9",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027119.zip",
-  "notes": "2027.1.1.9 修复 16 路只读复核发现的全部缺陷：奶毒/奶秀/奶花/奶药/奶歌与公共发送调度层共约 83 条（含 1.1.1.7 回归修复及大量边界/竞态/测试补强），全量回归 1846 项绿。",
-  "size": 3196863,
-  "sha256": "14817105f316984e843851d689dfa3d8587b8d629cc2eef9b096647b4d8cd1e5",
+  "version": "2027.1.1.10",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271110.zip",
+  "notes": "2027.1.1.10 修复 4 路盲区审查并经交叉审查确认的问题：①奶秀橙武附加繁音在读图失败/抓图失败时不再 fail-open 盲按；②UU 驱动 close/重连/跨实例重建时保留未抬键与左键账本并在恢复后有界补抬（同会话重按主键先抬）；③手动「应用热键」按真实绑定结果提示（可选键缺失与长按失败如实说明）、避免职业热键防抖期被旧配置覆盖；④奶秀左旋保护预算仅在新鲜样本确认余寒时缩短。全量离线回归 1883 项全绿。",
+  "size": 3200828,
+  "sha256": "de16d8cfdab335ebe6ea2b8fe869aedbb18ec790b4b5a78fa7d17cac1f59575b",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027119.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271110.zip",
     "size": 1730,
-    "sha256": "f1b159f073f3ccb5e552d415eaff8ad203fc6f6db9904b07ea8a49d51c45ae9a"
+    "sha256": "fbd54ba77a245ffe76a4b3c3ba092278b2b4603b34798d68111d8b41d97ddd75"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027119.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271110.zip",
     "size": 12753,
-    "sha256": "1bfb7c7ce87592dc0d69e45ec1b4dc9994ca82db2489458fd6e6859c6d34eeab"
+    "sha256": "ec89c1c3af6a47dd1fdb220b0bf44f09dd847e8e0cd17ab5268dae466eeef932"
   }
 }
