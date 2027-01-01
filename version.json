@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.8",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027118.zip",
-  "notes": "2027.1.1.8 奶毒圣蝎加速期醉舞名义内置CD加 10ms 容错：由 2000/1.3≈1538ms 调整为 1548ms（有效 ICD=1548+用户补偿，默认100ms→1648ms），普通醉舞仍为 2000+补偿。",
-  "size": 3183956,
-  "sha256": "14938a46835e723e3258d32f3e741e3962ce128e9e7e6dceffe378f20c057c96",
+  "version": "2027.1.1.9",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027119.zip",
+  "notes": "2027.1.1.9 修复 16 路只读复核发现的全部缺陷：奶毒/奶秀/奶花/奶药/奶歌与公共发送调度层共约 83 条（含 1.1.1.7 回归修复及大量边界/竞态/测试补强），全量回归 1846 项绿。",
+  "size": 3196863,
+  "sha256": "14817105f316984e843851d689dfa3d8587b8d629cc2eef9b096647b4d8cd1e5",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027118.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027119.zip",
     "size": 1730,
-    "sha256": "12061983836f1c319ee475d8deba80e98a0a3e57ed642de33df8fb062e4795ff"
+    "sha256": "f1b159f073f3ccb5e552d415eaff8ad203fc6f6db9904b07ea8a49d51c45ae9a"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027118.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027119.zip",
     "size": 12753,
-    "sha256": "b9ebf3332a3e119f5c6090fde95d9a748955f5fbbe70df86aec7534e11628f34"
+    "sha256": "1bfb7c7ce87592dc0d69e45ec1b4dc9994ca82db2489458fd6e6859c6d34eeab"
   }
 }
