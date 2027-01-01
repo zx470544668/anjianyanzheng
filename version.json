@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.7",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027117.zip",
-  "notes": "2027.1.1.7 批量修复审计确认的去重缺陷共 44 项：6 路跨职业新发现 6 项（橙武等待锁内复查、技能自身CD按keydown回执、奶花彼针冷却/HP防重窗、奶药飘黄防重窗与七情收尾）+ 旧审计复核确认缺陷 38 项（奶毒爆发/基础循环、奶花水月窗口与资源账本、奶药犹解/素柯/药性/温寒观测、奶歌绽雪/HOT判档等）；另保留并强化既有回归。",
-  "size": 3183948,
-  "sha256": "ebd37332e1779ac71a58a789f291c6045494bdf20a30c95f20e3adff8b12ae75",
+  "version": "2027.1.1.8",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_2027118.zip",
+  "notes": "2027.1.1.8 奶毒圣蝎加速期醉舞名义内置CD加 10ms 容错：由 2000/1.3≈1538ms 调整为 1548ms（有效 ICD=1548+用户补偿，默认100ms→1648ms），普通醉舞仍为 2000+补偿。",
+  "size": 3183956,
+  "sha256": "14938a46835e723e3258d32f3e741e3962ce128e9e7e6dceffe378f20c057c96",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027117.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_2027118.zip",
     "size": 1730,
-    "sha256": "27a3119bf11cdaa200611e0ffa73c74b412c5fc334793f449a10c82ed0703364"
+    "sha256": "12061983836f1c319ee475d8deba80e98a0a3e57ed642de33df8fb062e4795ff"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027117.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_2027118.zip",
     "size": 12753,
-    "sha256": "d63e8cb58a8a29ae7a64f23af861dd4b6ce2e3a307c23e60e8d3d0d4070da6fb"
+    "sha256": "b9ebf3332a3e119f5c6090fde95d9a748955f5fbbe70df86aec7534e11628f34"
   }
 }
