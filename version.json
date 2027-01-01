@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.10",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271110.zip",
-  "notes": "2027.1.1.10 修复 4 路盲区审查并经交叉审查确认的问题：①奶秀橙武附加繁音在读图失败/抓图失败时不再 fail-open 盲按；②UU 驱动 close/重连/跨实例重建时保留未抬键与左键账本并在恢复后有界补抬（同会话重按主键先抬）；③手动「应用热键」按真实绑定结果提示（可选键缺失与长按失败如实说明）、避免职业热键防抖期被旧配置覆盖；④奶秀左旋保护预算仅在新鲜样本确认余寒时缩短。全量离线回归 1883 项全绿。",
-  "size": 3200828,
-  "sha256": "de16d8cfdab335ebe6ea2b8fe869aedbb18ec790b4b5a78fa7d17cac1f59575b",
+  "version": "2027.1.1.11",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271111.zip",
+  "notes": "2027.1.1.11 奶毒圣蝎醉舞与四梯队盲区修复：①圣蝎醉舞加速严格只信已确认反槽（图标暗=False 才按 1548+补偿，去掉本地8s账本提前截断），链尾与千蝶后第2发醉舞前均实时单抓圣蝎图标，不再用献祭前缓存帧误判 2110；普通醉舞按下满1秒后实时单抓复查，确认圣蝎buff则把本次到期钟提前回加速节奏（含千蝶前等待）；②OCR：9:4%等分隔符误拼、快缓存签名覆盖彩色快路窗、底板投票绑定本帧防串帧、空读退避跨ROI、填充模型热加载竞态与OOD缓存键、采样帧与写盘失败不占指纹；③识别与模板：零方差/灰度极差<8模板拒存拒配、外置目标抓图失败不回退主槽（运行态与测试页同口径）、换框重置校准、ROI负坐标、低分拒读0%不误判阵亡；④配置/热更/QTE/HDR：拒绝空壳职业档案清空现有配置、拒绝把职业导出文件当整配置加载、职业导入类型与未知来源校验、热更快照与旧通知隔离、QTE逐键前台复核、ZIP分片比对修正、HDR拓扑缓存代次与换屏白点恢复。全量离线回归全绿。",
+  "size": 3209859,
+  "sha256": "07c8957a07ee5d0e38af5164bfc5a053ef6208da63ab6ec563ee2d79f4c81a1e",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271110.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271111.zip",
     "size": 1730,
-    "sha256": "fbd54ba77a245ffe76a4b3c3ba092278b2b4603b34798d68111d8b41d97ddd75"
+    "sha256": "abd120e6538b27f2f297c80a25e2a8b347598dbf322e754c1f6f1cd668365828"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271110.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271111.zip",
     "size": 12753,
-    "sha256": "ec89c1c3af6a47dd1fdb220b0bf44f09dd847e8e0cd17ab5268dae466eeef932"
+    "sha256": "7426f66bbc36644022f275350bf0d72e639fcc3c8a8f778957ed52635b875b4a"
   }
 }
