@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.18",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271118.zip",
-  "notes": "2027.1.1.18 奶歌界面样式微调：常驻阳春白雪/常驻高山流水两个单选按钮改用与勾选框相同的字体字重与高度；「阳春白雪站桩治疗量高，高山流水适合多走位boss更灵活」说明文字移到长轴联动下方独立一行，使用界面默认字体与颜色不再灰字折行。",
-  "size": 3264993,
-  "sha256": "d15b4ce598eb54dac72587bc26f1d53a6502f5c000dc77457a51c8da9e50655d",
+  "version": "2027.1.1.19",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271119.zip",
+  "notes": "2027.1.1.19 奶歌界面排布修正：常驻阳春白雪/常驻高山流水两个单选按钮与说明文字「阳春白雪站桩治疗量高，高山流水适合多走位boss更灵活」同处长轴联动一行、紧贴单选右侧，说明文字使用界面默认字体与颜色并禁止自动换行拆成多行。",
+  "size": 3264900,
+  "sha256": "93a9e6da62f35e412789e7c4650363f90bec07c8b7a416d6ccfb3105b7734951",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271118.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271119.zip",
     "size": 1730,
-    "sha256": "397c591112a72c185291d361179ad8e453f4156df7dd830c78ccbeb6e2f3f99d"
+    "sha256": "0f3de0de620b16a14a13ab2009dc43db625948421fb79947815b533a08a24a1c"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271118.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271119.zip",
     "size": 13306,
-    "sha256": "759336da6e39871ec3c68a330025f317b16ba6272cc67b9680212458c313c9d7"
+    "sha256": "294882abd2da1abdb9473edf8217aff1596352f539b176ce77f7114e43a09c76"
   }
 }
