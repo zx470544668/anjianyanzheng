@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.20",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271120.zip",
-  "notes": "奶歌调度优先级改为：补双HOT > 一键爆发 > 自动技能 > 血量触发 > 普通循环。爆发等待期间可先补/续商角并宫扩散，收孤影与回档确认保留窗口保护；阳春等自动技能先于血量羽，默认阈值及常驻曲风选择不变。",
-  "size": 3267240,
-  "sha256": "3b01aacab5fdeb9817955664751d316184f41fdcbc573119d53893c78b2f769d",
+  "version": "2027.1.1.21",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271121.zip",
+  "notes": "奶歌切风时序修正：在上一发瞬发技能公CD空档提前切换已确定的目标曲风，下一拍直接施放宫等技能；切风不重落公CD，切后主动统一遵守从实际切风落键起算的1秒内置CD，已提前切风则不追加整拍等待；保留3秒切风CD、新帧确认、读条和生命周期保护。",
+  "size": 3272421,
+  "sha256": "8a280de4d1b07527f6701ea6540a38ffa665bf33a36a16fcb58bbf6303bc403d",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271120.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271121.zip",
     "size": 1730,
-    "sha256": "5459f76fec0e81a79747b9dedb8126bc81528d22bb66e2f5f60d61b1909b4fbe"
+    "sha256": "68f8dd0dd608e0249a0633c188e7b6122cb7910fb6b9a7af0581429cf152278c"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271120.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271121.zip",
     "size": 13306,
-    "sha256": "08ab4ba1c153457815872fd93167dfac94d4e9cbd26a537da9c39a5b210766dc"
+    "sha256": "64807ad6cc514a610ac928f13639a3c9cb79cf534fb95125148bc728fbec3be2"
   }
 }
