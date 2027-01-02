@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.16",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271116.zip",
-  "notes": "2027.1.1.16 剩余盲区专题审查与修复（HDR 子系统、奶歌独立运行层、血量一键重框）：①HDR 抓屏与显示状态：修复 HDR 抓屏策略设为关闭后再切回自动/始终不再尝试 HDR 的问题（需重启才恢复）；普通实时现抓 HDR 帧增加采集时间下界，避免读到按键前的缓存帧；显示器状态含未知项时缩短缓存时间加速恢复，修复同代慢查询覆盖新状态快照；GPU 自动 HDR 偏好枚举不完整时重新打开句柄重读，避免残表误判全局开关；HDR 采集同代格式切换隔离在途旧包、保留探测首帧避免冷启动空等；②温寒 HDR 标定：白点标定绑定来源显示器，跨屏框选或微调后自动失效重标并拒绝迟到的旧屏回写，避免旧白点配新屏名污染配置；同屏恢复空值/异常值时重置标定，拒绝 inf/超大白点导致的映射全黑；③一键重框：优先选择与用户粗框内文字中心对应的候选，避免误选相邻满血条；试高与写回统一使用量化后的裁剪比例，避免差 1px 掉出快速识别；回填 ROI/比例/偏移期间阻断控件信号防后台读到中间组合；预览失败时保留失败提示不再显示完成；④奶歌运行层：修复孤影自然到期后凭到期前采集的旧亮帧误发收键、推迟本地 CD 的问题；⑤测试卫生：提示读取测试改用独立临时目录。",
-  "size": 3255480,
-  "sha256": "1a951ab0e3e82ac4db29c78d826d62bf8eb6baf1c02f05d4d3fe60eb38306528",
+  "version": "2027.1.1.17",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271117.zip",
+  "notes": "2027.1.1.17 奶歌改版与龙门飞剑 QTE 修复：①奶歌 4 个自动技能（阳春白雪/云生结海/笑傲光阴/孤影化双）改为勾选+血量百分比阈值触发（默认 80%/50%/45%/35%）：笑傲与云生仅在梅花曲风释放（临时切梅花，干完切回常驻曲风），阳春按血量触发阳春主动并同轮接首羽、孤影直接开启；②奇穴引芳右侧新增常驻曲风互斥单选（常驻阳春白雪默认 / 常驻高山流水）与说明文案：平时维持所选曲风，临时切风干完回常驻；常驻阳春时铺 HOT/续 HOT 读宫直接在阳春曲风读宫不再切高山，常驻高山保持宫走高山；③删除奶歌职业栏「监控语义」说明行；④奶歌交叉审查残余修复：切风途中血量回升/估算值复核不放大招、切风未发键不饿死补 HOT 与治疗填充、零羽不空开阳春主动、热更新常驻曲风实时生效、单选切换只触发一次热更新；⑤龙门飞剑 QTE 修复启动后自动切回游戏失效：修复 GSA 自身 3 秒前台宽限被误判为游戏已在前台而跳过切窗、以及启动瞬间游戏句柄为 0 导致不最小化/不激活游戏的问题，改为严格游戏 PID 前台判定并支持延迟句柄绑定与诊断日志。",
+  "size": 3264875,
+  "sha256": "e15270d6420a694e1d4bfd20f811cbbf53a6135e75e730f179b24f3612c0949b",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271116.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271117.zip",
     "size": 1730,
-    "sha256": "d5a39d6aea9ec930dc54ba1c9462ef74a64288f3720ef8a918776ebfed632486"
+    "sha256": "ddaa5366327e706116f8046cad84b878d2ebd65460184509fa7c02a2f0942572"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271116.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271117.zip",
     "size": 13306,
-    "sha256": "cb3db452ca2b096687f302d5d101d7add71764dd1241655d7cb2653e60b88ea5"
+    "sha256": "92201e989fe1dc3ad4145648d11a1504f7332915b15d33ceccc4ac9048e43e13"
   }
 }
