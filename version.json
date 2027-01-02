@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.15",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271115.zip",
-  "notes": "2027.1.1.15 32 路覆盖审查与修复（盘外打包/引导脚本与弱覆盖链路补审）：①输入/引擎：停止或关窗后已进入 UU 的普通技能不再按主键；引擎查窗写回改 CAS 防旧查询覆盖新绑定 HWND；普通技能本地 CD 与手动抑制表改用单调钟防系统时间回拨提前冷却或复活忽略；修复热键 ctrl+num+ 旧别名经 UI 往返后拒发，按下前拒发精准撤回本次自发标记；②单实例/启动：修复单实例交接客户端漏读缓冲回复导致新旧窗口双双退出，关窗被拒后恢复关闭状态供后续激活，未加载的残留 app_update 版本记录不再压过真实版本漏报更新，日志目录被占用自动降级且崩溃日志不掩盖原异常；③字库/OCR/抓图：字库名防路径穿越校验，删除字库同步重置默认字库，识别锚点脏数据不再阻断启动，OCR 分数门 0 不被误覆盖，WGC fresh=True 只收请求后新帧不混拼旧缓存；④配置/更新：防止跨目录快照保存改写旧安装配置，三源热更先校验清单字段、下载失配自动切换备用源重试，热更文件已提交但自动启动失败不再误报替换失败，日志行数读取失败按未知重计；⑤打包/脚本：完整包校验四职业 jx3dat 与严格配置白名单，Start 模式避开执行中的 Apply 更新事务，温寒采集/标注/训练修复中文路径写读假失败、同名覆盖与导出失败覆盖模型；⑥仓库清理：运行态快照移出 Git 跟踪，默认配置去除硬编码本机路径，移除废弃 buke 驱动与历史补丁文件，启动 BAT 优先使用所在目录；⑦交叉审查补修：跨职业切回冷却按在外时长正常流逝、快照路径未获授权时不自动覆盖主档、启动健康检查遍历全部既有安装锁。",
-  "size": 3251539,
-  "sha256": "1274dd4ca062aedb6b3f1e08add9656c957a8690eec01967d59f970a3effb4c4",
+  "version": "2027.1.1.16",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271116.zip",
+  "notes": "2027.1.1.16 剩余盲区专题审查与修复（HDR 子系统、奶歌独立运行层、血量一键重框）：①HDR 抓屏与显示状态：修复 HDR 抓屏策略设为关闭后再切回自动/始终不再尝试 HDR 的问题（需重启才恢复）；普通实时现抓 HDR 帧增加采集时间下界，避免读到按键前的缓存帧；显示器状态含未知项时缩短缓存时间加速恢复，修复同代慢查询覆盖新状态快照；GPU 自动 HDR 偏好枚举不完整时重新打开句柄重读，避免残表误判全局开关；HDR 采集同代格式切换隔离在途旧包、保留探测首帧避免冷启动空等；②温寒 HDR 标定：白点标定绑定来源显示器，跨屏框选或微调后自动失效重标并拒绝迟到的旧屏回写，避免旧白点配新屏名污染配置；同屏恢复空值/异常值时重置标定，拒绝 inf/超大白点导致的映射全黑；③一键重框：优先选择与用户粗框内文字中心对应的候选，避免误选相邻满血条；试高与写回统一使用量化后的裁剪比例，避免差 1px 掉出快速识别；回填 ROI/比例/偏移期间阻断控件信号防后台读到中间组合；预览失败时保留失败提示不再显示完成；④奶歌运行层：修复孤影自然到期后凭到期前采集的旧亮帧误发收键、推迟本地 CD 的问题；⑤测试卫生：提示读取测试改用独立临时目录。",
+  "size": 3255480,
+  "sha256": "1a951ab0e3e82ac4db29c78d826d62bf8eb6baf1c02f05d4d3fe60eb38306528",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271115.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271116.zip",
     "size": 1730,
-    "sha256": "6f2cd5b0ce20123629927335869cd5bdc73877d660bde2759002bf498ff5dd0d"
+    "sha256": "d5a39d6aea9ec930dc54ba1c9462ef74a64288f3720ef8a918776ebfed632486"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271115.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271116.zip",
     "size": 13306,
-    "sha256": "58e66f1fb1bd213f510d10b898d33ab70c02004c67a80c6bf0e89b2d63420f98"
+    "sha256": "cb3db452ca2b096687f302d5d101d7add71764dd1241655d7cb2653e60b88ea5"
   }
 }
