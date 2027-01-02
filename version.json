@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.17",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271117.zip",
-  "notes": "2027.1.1.17 奶歌改版与龙门飞剑 QTE 修复：①奶歌 4 个自动技能（阳春白雪/云生结海/笑傲光阴/孤影化双）改为勾选+血量百分比阈值触发（默认 80%/50%/45%/35%）：笑傲与云生仅在梅花曲风释放（临时切梅花，干完切回常驻曲风），阳春按血量触发阳春主动并同轮接首羽、孤影直接开启；②奇穴引芳右侧新增常驻曲风互斥单选（常驻阳春白雪默认 / 常驻高山流水）与说明文案：平时维持所选曲风，临时切风干完回常驻；常驻阳春时铺 HOT/续 HOT 读宫直接在阳春曲风读宫不再切高山，常驻高山保持宫走高山；③删除奶歌职业栏「监控语义」说明行；④奶歌交叉审查残余修复：切风途中血量回升/估算值复核不放大招、切风未发键不饿死补 HOT 与治疗填充、零羽不空开阳春主动、热更新常驻曲风实时生效、单选切换只触发一次热更新；⑤龙门飞剑 QTE 修复启动后自动切回游戏失效：修复 GSA 自身 3 秒前台宽限被误判为游戏已在前台而跳过切窗、以及启动瞬间游戏句柄为 0 导致不最小化/不激活游戏的问题，改为严格游戏 PID 前台判定并支持延迟句柄绑定与诊断日志。",
-  "size": 3264875,
-  "sha256": "e15270d6420a694e1d4bfd20f811cbbf53a6135e75e730f179b24f3612c0949b",
+  "version": "2027.1.1.18",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271118.zip",
+  "notes": "2027.1.1.18 奶歌界面样式微调：常驻阳春白雪/常驻高山流水两个单选按钮改用与勾选框相同的字体字重与高度；「阳春白雪站桩治疗量高，高山流水适合多走位boss更灵活」说明文字移到长轴联动下方独立一行，使用界面默认字体与颜色不再灰字折行。",
+  "size": 3264993,
+  "sha256": "d15b4ce598eb54dac72587bc26f1d53a6502f5c000dc77457a51c8da9e50655d",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271117.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271118.zip",
     "size": 1730,
-    "sha256": "ddaa5366327e706116f8046cad84b878d2ebd65460184509fa7c02a2f0942572"
+    "sha256": "397c591112a72c185291d361179ad8e453f4156df7dd830c78ccbeb6e2f3f99d"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271117.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271118.zip",
     "size": 13306,
-    "sha256": "92201e989fe1dc3ad4145648d11a1504f7332915b15d33ceccc4ac9048e43e13"
+    "sha256": "759336da6e39871ec3c68a330025f317b16ba6272cc67b9680212458c313c9d7"
   }
 }
