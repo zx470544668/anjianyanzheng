@@ -1,9 +1,9 @@
 {
-  "version": "2027.1.1.21",
-  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271121.zip",
-  "notes": "奶歌切风时序修正：在上一发瞬发技能公CD空档提前切换已确定的目标曲风，下一拍直接施放宫等技能；切风不重落公CD，切后主动统一遵守从实际切风落键起算的1秒内置CD，已提前切风则不追加整拍等待；保留3秒切风CD、新帧确认、读条和生命周期保护。",
-  "size": 3272421,
-  "sha256": "8a280de4d1b07527f6701ea6540a38ffa665bf33a36a16fcb58bbf6303bc403d",
+  "version": "2027.1.1.22",
+  "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/hot_update_20271122.zip",
+  "notes": "奶歌切风主动保护按录屏29.92fps逐帧标定：切风后黄色倒计时转圈14~18帧约0.47~0.60s，阳春白雪与高山流水/梅花三弄统一为0.5s，从实际切风落键计时；保留3s切风CD、提前切风与新帧保护。",
+  "size": 3272408,
+  "sha256": "5846bb9f74d055d2852b8725f1e8e546f52d34d54735c0d303c37fc539d70d3a",
   "runtime_repair": {
     "schema": 1,
     "component": "jaraco-text",
@@ -22,13 +22,13 @@
         "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
       }
     ],
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271121.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/runtime_repair_jaraco_text_v1_20271122.zip",
     "size": 1730,
-    "sha256": "68f8dd0dd608e0249a0633c188e7b6122cb7910fb6b9a7af0581429cf152278c"
+    "sha256": "e8113d5b8f314092011a603779266ecf4a3b5e2e65da9a474f6cdb58af7ad8a8"
   },
   "bootstrap": {
-    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271121.zip",
+    "url": "https://raw.githubusercontent.com/zx470544668/anjianyanzheng/main/bootstrap_20271122.zip",
     "size": 13306,
-    "sha256": "64807ad6cc514a610ac928f13639a3c9cb79cf534fb95125148bc728fbec3be2"
+    "sha256": "7c6cd67bc0e79e3c703848a21cf6b0a96a21c563d314c1df31a388430e687594"
   }
 }
